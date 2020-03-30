@@ -1,4 +1,4 @@
 Welcome to the Snapper wiki!
 
 * [MVP List](https://github.com/andrewyoo94/Snapper/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/andrewyoo94/Snapper/wiki/Schema)
