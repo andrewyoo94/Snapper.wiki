@@ -1,8 +1,8 @@
-**MVP List**
+# **MVP List**
 
-Snapper is a Flickr clone where users will be able to manage and share their photos with the world. 
+## Snapper is a Flickr clone where users will be able to manage and share their photos with the world. 
 
-1. Hosting on Heroku (?) 
+1. Hosting on Heroku
 
 2. User Authentication/Creating a new session/Creating Demo User
 
