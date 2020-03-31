@@ -13,6 +13,7 @@
 | session_token   | string    | not null, unique      |
 | created_at      | datetime  | not null              |
 | updated_at	  | datetime  | not null              |
+* Users has many photos and likes
 
 ### Photos
 
