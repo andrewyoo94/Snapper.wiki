@@ -21,6 +21,7 @@
 | id              | integer   | not null, primary key |
 | body            | string    | not null              |
 | photographer_id | string    | not null, unique      |
+| user_likes      | array     | not null              |
 | created_at      | datetime  | not null              |
 | updated_at	  | datetime  | not null              |
 
