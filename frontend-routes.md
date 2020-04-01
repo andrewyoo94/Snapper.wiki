@@ -2,9 +2,11 @@
 
 * Root
      * App
-           * NavigationBar
-           * Main                            
-           * Footer
+          * NavigationBar
+          * Main                            
+          * Footer
+
+
 ### Routes below will render components in the main content 
 
 /  
