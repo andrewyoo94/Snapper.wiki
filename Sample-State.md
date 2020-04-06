@@ -63,7 +63,7 @@
                 photo_id: 10,
                 body: "Awesome picture of the desert.",
             }
-        },
+        }
     },
     ui: {
         loading: true/false
