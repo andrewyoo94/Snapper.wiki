@@ -11,7 +11,7 @@
 | session_token   | string    | not null, unique      |
 | created_at      | datetime  | not null              |
 | updated_at	  | datetime  | not null              |
-* A user has many photos
+* A user has many photos and comments
 
 ### Photos
 
@@ -24,6 +24,7 @@
 | created_at      | datetime  | not null              |
 | updated_at	  | datetime  | not null              |
 * photographer_id references users
+* A photo has many tags, comments
 
 ### Tags
 
