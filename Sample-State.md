@@ -41,20 +41,26 @@
         tags: {
             11: {
                 id: 11,
+                photo_id: 3,
                 name: "dog",
             },
             25: {
                 id: 25,
+                photo_id: 10,
                 name: "desert",
             }
         },
         comments: {
             46: {
                 id: 46,
+                user_id: 25,
+                photo_id: 3,
                 body: "Looks just like the cartoon!",
             },
             14: {
                 id: 14,
+                user_id: 11,
+                photo_id: 10,
                 body: "Awesome picture of the desert.",
             }
         },
