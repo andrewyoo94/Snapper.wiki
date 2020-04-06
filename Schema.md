@@ -20,7 +20,7 @@
 | id              | integer   | not null, primary key |
 | title           | string    | not null              |
 | description     | string    | not null              |
-| photographer_id | string    | not null, unique      |
+| photographer_id | integer   | not null, unique      |
 | created_at      | datetime  | not null              |
 | updated_at	  | datetime  | not null              |
 * photographer_id references users
