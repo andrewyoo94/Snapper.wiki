@@ -19,7 +19,11 @@
 * PATCH /api/photos/:id - edits a photo
 * DELETE /api/photos - removes a photo
 
-### likes 
-* POST /api/photos/:photo_id/likes - like a photo
-* DELETE /api/photos/:photo_id/likes - unlike a photo
+### tags
+* POST /api/photos/:photo_id/tags- create a tag for a photo
+* DELETE /api/photos/:photo_id/tags- delete a tag for a photo
+
+### comments
+* POST /api/photos/:photo_id/comments- comment on a photo
+* DELETE /api/photos/:photo_id/comments - delete comment on a photo
 
