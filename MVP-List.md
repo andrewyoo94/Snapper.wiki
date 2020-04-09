@@ -26,7 +26,10 @@
    * Contains information about the user
    * Displays user's album
 
-7. Search Photos and Users
+7. Production README 
+
+### BONUS 
+
+8. Search Photos and Users
    * Users can search for photos and other users through text 
 
-8. Production README 
