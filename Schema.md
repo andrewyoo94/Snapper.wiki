@@ -19,7 +19,7 @@
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | title           | string    | not null              |
-| description     | string    | not null              |
+| description     | text      | not null              |
 | photographer_id | integer   | not null, unique      |
 | created_at      | datetime  | not null              |
 | updated_at	  | datetime  | not null              |
